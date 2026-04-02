@@ -1,0 +1,14 @@
+Co to jest Resource w Springu?;Resource to interfejs Springa reprezentujący zewnętrzny zasób (plik, URL, classpath resource) w sposób niezależny od implementacji.
+Co to jest ClassPathResource w Springu?;ClassPathResource to implementacja Resource do ładowania zasobów z classpath aplikacji.
+Co to jest FileSystemResource w Springu?;FileSystemResource to implementacja Resource do ładowania zasobów z systemu plików.
+Co to jest UrlResource w Springu?;UrlResource to implementacja Resource do ładowania zasobów z URL (HTTP FTP etc.).
+Co to jest PropertySource w Springu?;PropertySource to abstrakcja reprezentująca źródło property values (np. plik properties, environment variables, system properties).
+Co to jest @PropertySource w Springu?;@PropertySource to adnotacja do ładowania plików properties do Spring Environment.
+Co to jest Environment w Springu?;Environment to interfejs udostępniający profile i property values aplikacji dziedziczący z PropertyResolver.
+Co to jest @Value w Springu?;@Value to adnotacja do wstrzykiwania property values do pól, metod i parametrów konstruktora.
+Co to jest placeholder resolution w Springu?;Placeholder resolution to mechanizm zamiany ${property.name} na odpowiednie property value w konfiguracjach.
+Jak wstrzyknąć wartość z property file?;@Value("${property.name}") wstrzykuje wartość property lub #{environment['property.name']} w SpEL.
+Co to jest ResourceLoader w Springu?;ResourceLoader to interfejs udostępniający metodę getResource() do ładowania zasobów z różnych lokalizacji.
+Co to jest ResourcePatternResolver w Springu?;ResourcePatternResolver to rozszerzenie ResourceLoader wspierające wzorce takie jak classpath*: dla ładowania wielu zasobów jednocześnie.
+Co to jest application.properties w Springu?;application.properties to domyślny plik properties z konfiguracją Spring Boot automatycznie ładowany przy starcie aplikacji.
+Co to jest default values w @Value?;@Value("${property.name:default-value}") pozwala na określenie wartości domyślnej gdy property nie istnieje.

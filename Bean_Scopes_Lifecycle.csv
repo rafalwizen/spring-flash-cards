@@ -1,0 +1,14 @@
+Jakie są dwa podstawowe bean scopes w Springu?;Singleton (domyślny - jedna instancja na kontener) i Prototype (nowa instancja przy każdym żądaniu beanu).
+Co oznacza bean scope singleton?;Singleton oznacza że kontener Spring tworzy tylko jedną instancję beana i udostępnia tę samą instancję przy każdym żądaniu tego beana.
+Co oznacza bean scope prototype?;Prototype oznacza że kontener Spring tworzy nową instancję beana przy każdym żądaniu tego beana.
+Jakie są web-aware bean scopes w Springu?;Request Session Application i WebSocket scopes - dostępne tylko w środowisku webowym.
+Jaki jest domyślny bean scope w Springu?;Singleton jest domyślnym bean scope w Springu.
+Co to są lifecycle callbacks w Springu?;Lifecycle callbacks to metody wywoływane w określonych momentach życia beana - inicjalizacji i zniszczenia.
+Które metody są wywoływane po utworzeniu i przed zniszczeniem beana?;@PostConstruct (po utworzeniu) i @PreDestroy (przed zniszczeniem) - są to standardowe JSR-250 lifecycle callbacks.
+Jakie są trzy sposoby definiowania lifecycle callbacks?;Adnotacje @PostConstruct/@PreDestroy, interfejs InitializingBean/DisposableBean i init-method/destroy-method w XML lub @Bean.
+Co to jest BeanPostProcessor w Springu?;BeanPostProcessor to interfejs pozwalający na modyfikację bean instances przed lub po ich inicjalizacji. Używany do niestandardowej logiki tworzenia beanów.
+Jak Spring zarządza zależnościami singleton beans z prototype bean dependencies?;Singleton bean z zależnością do prototype beana otrzymuje referencję do prototype beana przy inicjalizacji i używa tej samej instancji, chyba że zostanie użyta inna metoda wstrzykiwania.
+Co to jest SmartLifecycle w Springu?;SmartLifecycle to rozszerzenie interfejsu Lifecycle dodające metody isAutoStartup() i isRunning() do zarządzania lifecycle beana w środowisku webowym.
+Co to jest lifecycle phases w Springu?;Lifecycle phases to mechanizm określający kolejność startu i zatrzymania beanów definiowany przez wartość int w interfejsie Phased.
+Jak rozwiązać problem singleton beans z prototype dependencies przy każdym wywołaniu?;Można użyć ObjectProvider lookup method injection lub @Scope(value = ConfigurableBeanFactory.SCOPE_PROTOTYPE proxyMode = ScopedProxyMode.TARGET_CLASS).
+Co to jest BeanFactoryPostProcessor w Springu?;BeanFactoryPostProcessor to interfejs pozwalający na modyfikację bean definitions przed ich inicjalizacją. Wykonywany przed BeanPostProcessor.

@@ -1,0 +1,49 @@
+Co to jest Spring IoC Container?;Spring IoC Container to core kontener odpowiedzialny za tworzenie konfigurację i zarządzanie obiektami (beanami) w aplikacji Spring. Jest to implementacja wzorca Inversion of Control.
+Jakie są dwa główne rodzaje Dependency Injection w Springu?;Constructor Injection (wstrzykiwanie przez konstruktor) i Setter Injection (wstrzykiwanie przez metody set).
+Jakie są dwa podstawowe bean scopes w Springu?;Singleton (domyślny - jedna instancja na kontener) i Prototype (nowa instancja przy każdym żądaniu beanu).
+Do czego służy adnotacja @Component w Springu?;@Component oznacza klasę jako komponent Springa który zostanie automatycznie wykryty i zarejestrowany jako bean przez mechanizm classpath scanning.
+Czym różni się @Autowired od @Resource?;@Autowired to adnotacja Springa wspierająca autowiring przez typ, podczas gdy @Resource to adnotacja JSR-250 wspierająca autowiring przez nazwę.
+Jakie są dwa główne sposoby konfiguracji kontenera Spring IoC?;Konfiguracja XML i konfiguracja Java-based z użyciem adnotacji @Configuration i @Bean.
+Czym się różni @Configuration od @Component?;@Configuration oznacza klasę jako źródło definicji beanów z pełną obsługą CGLIB dla metod @Bean podczas gdy @Component jest bardziej ogólną adnotacją dla komponentów.
+Które metody są wywoływane po utworzeniu i przed zniszczeniem beana?;@PostConstruct (po utworzeniu) i @PreDestroy (przed zniszczeniem) - są to standardowe JSR-250 lifecycle callbacks.
+Co to jest AOP w Springu?;AOP (Aspect-Oriented Programming) to technika pozwalająca oddzielić cross-cutting concerns (np. logging, transakcje, security) od głównej logiki biznesowej.
+Co to jest SpEL?;SpEL (Spring Expression Language) to wyrafinowany język wyrażeń Springa używany do dynamicznego dostępu do i manipulowania obiektami atrybutami i metodami w konfiguracjach beanów.
+Co to jest MockMvc w Springu?;MockMvc to framework do testowania kontrolerów Spring MVC bez konieczności uruchamiania pełnego serwera HTTP.
+Co to jest @Transactional w Springu?;@Transactional to adnotacja oznaczająca metody lub klasy które powinny być wykonane w transakcji. Spring automatycznie zarządza transakcją dla oznaczonych metod.
+Co to jest JdbcTemplate w Spring?;JdbcTemplate to klasa upraszczająca pracę z JDBC automatycznie obsługująca wyjątki connections statements i resources.
+Co to jest @Repository w Spring Data?;@Repository oznacza klasę jako repozytorium i automatycznie tłumaczy wyjątki bazodanowe na DataAccessException z Springa.
+Co to jest @Valid w Springu?;@Valid to adnotacja do walidacji parametrów metod i pól beanów. Wyzwala walidację zgodną z Bean Validation.
+Co to jest @Profile w Springu?;@Profile to adnotacja do aktywowania beanów w zależności od aktywnego profilu (np. dev, test, prod).
+Co to jest ApplicationContext w Springu?;ApplicationContext to rozszerzenie BeanFactory z dodatkowymi funkcjami takimi jak wsparcie dla i18n, publikacja zdarzeń i integracja z web layer.
+Co to są stereotype annotations w Springu?;Stereotype annotations to specjalizacje @Component: @Service (warstwa serwisów), @Repository (warstwa DAO), @Controller (warstwa kontrolerów MVC).
+Do czego służy adnotacja @Value w Springu?;@Value służy do wstrzykiwania wartości z property sources do pól metod i parametrów konstruktora.
+Co to jest @Qualifier w Springu?;@Qualifier służy do rozwiązywania ambigualności gdy wiele beanów pasuje do tego samego typu wstrzykiwania.
+Jak włączyć profile w Springu?;Profile można włączyć przez @ActiveProfiles w testach spring.profiles.active w application.properties lub przez API.
+Co to jest @SpringBootTest w Spring Test?;@SpringBootTest to adnotacja do tworzenia ApplicationContext i testowania całej aplikacji Spring włącznie z pełną inicjalizacją kontekstu Springa.
+Co to jest transaction propagation w Springu?;Transaction propagation określa jak transakcje interagują ze sobą np. REQUIRED (domyślny), REQUIRES_NEW, NESTED.
+Co oznacza propagation REQUIRED?;REQUIRED oznacza że metoda dołączy do istniejącej transakcji lub stworzy nową jeśli żadna nie istnieje.
+Co to jest DataSource w Spring?;DataSource to interfejs reprezentujący fabrykę połączeń z bazą danych. Spring udostępnia różne implementacje DataSource dla różnych potrzeb.
+Co to jest Resource w Springu?;Resource to interfejs Springa reprezentujący zewnętrzny zasób (plik, URL, classpath resource) w sposób niezależny od implementacji.
+Co to jest PropertySource w Springu?;PropertySource to abstrakcja reprezentująca źródło property values (np. plik properties, environment variables).
+Co to jest Environment w Springu?;Environment to interfejs udostępniający profile i property values aplikacji dziedziczący z PropertyResolver.
+Co to jest @NotNull w Bean Validation?;@NotNull to adnotacja walidacyjna oznaczająca że pole nie może być null.
+Co to jest Aspect w AOP?;Aspect to moduł zawierający cross-cutting concerns. W Springu aspects są implementowane jako klasy oznaczone @Aspect.
+Co to jest Join Point w AOP?;Join Point to punkt w wykonaniu programu gdzie aspect może być zastosowany np. wywołanie metody, rzucenie wyjątku.
+Co to jest Pointcut w AOP?;Pointcut to wyrażenie które wybiera join points do użycia z danym aspectem.
+Co to jest Advice w AOP?;Advice to akcja podjęta przez aspect w konkretnym join pointie. Spring obsługuje Before, After, AfterReturning, AfterThrowing i Around advice.
+Co to jest @Around w Spring AOP?;@Around to advice które opakowuje wywołanie metody. Pozwala na wykonanie kodu przed i po wywołaniu metody.
+Co to jest @Before w Spring AOP?;@Before to advice które jest wykonywane przed wywołaniem metody targetowej.
+Co to jest @After w Spring AOP?;@After to advice które jest wykonywane po wywołaniu metody targetowej niezależnie od tego czy zakończyła się sukcesem czy wyjątkiem.
+Co to jest @AfterReturning w Spring AOP?;@AfterReturning to advice które jest wykonywane tylko gdy metoda targetowa zwraca wynik pomyślnie.
+Co to jest @AfterThrowing w Spring AOP?;@AfterThrowing to advice które jest wykonywane tylko gdy metoda targetowa rzuca wyjątek.
+Co to jest @Size w Bean Validation?;@Size to adnotacja walidacyjna oznaczająca że String Collection Map lub array musi być pomiędzy określonymi rozmiarami.
+Co to jest @Min i @Max w Bean Validation?;@Min i @Max to adnotacje walidacyjne oznaczające że liczbowe pole musi być większe lub równe min i mniejsze lub równe max.
+Co to jest @Email w Bean Validation?;@Email to adnotacja walidacyjna oznaczająca że String musi być poprawnym adresem email.
+Co to jest @Pattern w Bean Validation?;@Pattern to adnotacja walidacyjna oznaczająca że String musi pasować do określonego wyrażenia regularnego.
+Co to jest NamedParameterJdbcTemplate w Spring?;NamedParameterJdbcTemplate to rozszerzenie JdbcTemplate wspierające nazwane parametry zamiast positional parameters w zapytaniach SQL.
+Co to jest DataAccessException w Spring?;DataAccessException to hierarchia wyjątków Springa do obsługi błędów dostępu do danych. Jest typu runtime exception.
+Co to jest CrudRepository w Spring Data?;CrudRepository to interfejs podstawowy w Spring Data udostępniający podstawowe operacje CRUD dla encji.
+Co to jest JpaRepository w Spring Data?;JpaRepository to interfejs rozszerzający CrudRepository o specyficzne dla JPA metody.
+Co to jest EntityManager w JPA?;EntityManager to główny interfejs JPA do pracy z encjami zapytaniami i transakcjami. Spring automatycznie zarządza jego lifecycle.
+Co to jest ClassPathResource w Springu?;ClassPathResource to implementacja Resource do ładowania zasobów z classpath aplikacji.
+Co to jest safe navigation operator w SpEL?;Safe navigation operator (?.) pozwala na bezpieczny dostęp do właściwości, które mogą być null.

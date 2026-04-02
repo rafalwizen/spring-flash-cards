@@ -1,0 +1,14 @@
+Co to jest @Profile w Springu?;@Profile to adnotacja do aktywowania beanów w zależności od aktywnego profilu (np. dev, test, prod). Używane do różnych konfiguracji dla różnych środowisk.
+Jakie są typowe profile w Springu?;Typowe profile to dev (development), test (testing), staging i prod (production).
+Jak włączyć profile w Springu?;Profile można włączyć przez @ActiveProfiles w testach spring.profiles.active w application.properties przez API lub przez zmienną środowiskową SPRING_PROFILES_ACTIVE.
+Jak oznaczyć bean jako aktywny tylko w konkretnym profilu?;Używając @Profile("profil") na klasie konfiguracyjnej lub konkretnej metodzie @Bean.
+Co to jest @ActiveProfiles w Spring Test?;@ActiveProfiles to adnotacja testowa do określenia które profile mają być aktywne podczas wykonywania testów.
+Jakie są zalety używania profilów w Springu?;Profile pozwalają na różne konfiguracje dla różnych środowisk ułatwiają testowanie i deployment zapewniają separację konfiguracji.
+Co to jest spring.profiles.active?;spring.profiles.active to property używane do aktywacji określonych profilów w aplikacji Spring.
+Co to jest spring.profiles.include?;spring.profiles.include to property używane do włączenia dodatkowych profilów oprócz aktywnych profilów.
+Jak ustawić domyślny profil w Springu?;Można użyć spring.profiles.default property lub ustawić @Profile na beanach z warunkiem "!profile".
+Czy bean może być aktywny w wielu profilach?;Tak bean może być aktywny w wielu profilach używając @Profile({"profil1" "profil2"}) lub logicznych operatorów ! i &.
+Jak używać operatorów logicznych w @Profile?;W @Profile można użyć operatorów ! (NOT) i & (AND) np. @Profile("!prod") lub @Profile("dev & feature").
+Co to jest profile-specific property files w Springu?;Spring automatycznie ładuje application-{profil}.properties dla każdego aktywnego profilu np. application-dev.properties dla profilu dev.
+Jak sprawdzić aktywne profile w Springu?;Można użyć Environment.getActiveProfiles() lub autowire Environment i wywołać getActiveProfiles().
+Co to jest profile groups w Springu?;Profile groups pozwalają na grupowanie profilów np. dev-group: dev, feature.

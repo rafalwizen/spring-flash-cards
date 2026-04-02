@@ -1,0 +1,14 @@
+Co to jest MockMvc w Springu?;MockMvc to framework do testowania kontrolerów Spring MVC bez konieczności uruchamiania pełnego serwera HTTP. Pozwala na symulację żądań HTTP i weryfikację odpowiedzi.
+Co to jest @SpringBootTest w Spring Test?;@SpringBootTest to adnotacja do tworzenia ApplicationContext i testowania całej aplikacji Spring włącznie z pełną inicjalizacją kontekstu Springa.
+Co to jest WebTestClient w Springu?;WebTestClient to reactive HTTP client do testowania endpointów webowych. Obsługuje zarówno blocking API jak i non-blocking reactive streams.
+Co to jest @MockBean w Spring Test?;@MockBean tworzy mock implementation danego beana w kontekście Springa zastępując prawdziwy bean w testach.
+Co to jest @TestPropertySource w Spring Test?;@TestPropertySource pozwala na dostarczenie property values specyficznych dla testów nadpisując standardowe property sources.
+Co to jest @Transactional w Spring Test?;@Transactional w Spring Test oznacza że test jest wykonywany w transakcji, która jest rollbackowana po zakończeniu testu. Zapewnia izolację testów.
+Co to jest @Sql w Spring Test?;@Sql pozwala na wykonywanie skryptów SQL przed lub po testach do przygotowania lub oczyszczenia bazy danych.
+Co to jest JdbcTemplate w Spring?;JdbcTemplate to klasa upraszczająca pracę z JDBC automatycznie obsługująca wyjątki, connections, statements i resources.
+Co to jest @DataJpaTest w Spring Test?;@DataJpaTest to adnotacja do testowania komponentów JPA, tworzy minimalny kontekst z beanami JPA i testuje tylko warstwę bazy danych.
+Co to jest @AutoConfigureTestDatabase w Spring Test?;@AutoConfigureTestDatabase pozwala na automatyczną konfigurację testowej bazy danych np. H2 lub HSQLDB zamiast produkcyjnej bazy danych.
+Co to jest @WebMvcTest w Spring Test?;@WebMvcTest to adnotacja do testowania warstwy kontrolerów MVC, ładując tylko komponenty MVC bez pełnej inicjalizacji kontekstu Springa.
+Co to jest @AutoConfigureMockMvc w Spring Test?;@AutoConfigureMockMvc automatycznie konfiguruje MockMvc dla testów webowych bez konieczności ręcznej konfiguracji.
+Co to jest @DirtiesContext w Spring Test?;@DirtiesContext wymusza ponowne załadowanie kontekstu Springa przed lub po teście gdy kontekst został zmieniony.
+Co to jest @TestConfiguration w Spring Test?;@TestConfiguration to specjalny rodzaj konfiguracji używany tylko w testach do nadpisywania lub dodawania beanów testowych.

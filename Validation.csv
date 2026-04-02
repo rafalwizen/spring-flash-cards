@@ -1,0 +1,14 @@
+Co to jest Bean Validation w Springu?;Bean Validation to standard JSR-303/JSR-349 do walidacji obiektów Java. Spring integruje ten standard i wspiera adnotacje walidacyjne.
+Co to jest @Valid w Springu?;@Valid to adnotacja do walidacji parametrów metod i pól beanów. Wyzwala walidację zgodną z Bean Validation.
+Co to jest @NotNull w Bean Validation?;@NotNull to adnotacja walidacyjna oznaczająca że pole nie może być null.
+Co to jest @Size w Bean Validation?;@Size to adnotacja walidacyjna oznaczająca że String Collection Map lub array musi być pomiędzy określonymi rozmiarami.
+Co to jest @Min i @Max w Bean Validation?;@Min i @Max to adnotacje walidacyjne oznaczające że liczbowe pole musi być większe lub równe min i mniejsze lub równe max.
+Co to jest @Email w Bean Validation?;@Email to adnotacja walidacyjna oznaczająca że String musi być poprawnym adresem email.
+Co to jest @Pattern w Bean Validation?;@Pattern to adnotacja walidacyjna oznaczająca że String musi pasować do określonego wyrażenia regularnego.
+Co to jest @Past i @Future w Bean Validation?;@Past i @Future to adnotacje walidacyjne oznaczające że Date, Calendar lub LocalDateTime musi być w przeszłości lub przyszłości.
+Co to jest @NotBlank w Bean Validation?;@NotBlank to adnotacja walidacyjna oznaczająca że String nie może być null i musi mieć co najmniej jeden nie-whitespace znak.
+Co to jest @Positive i @Negative w Bean Validation?;@Positive i @Negative to adnotacje walidacyjne oznaczające że liczbowe pole musi być większe lub mniejsze od 0.
+Co to jest @NotEmpty w Bean Validation?;@NotEmpty to adnotacja walidacyjna oznaczająca że String Collection Map lub array nie może być null ani pusty.
+Co to jest @DecimalMin i @DecimalMax w Bean Validation?;@DecimalMin i @DecimalMax to adnotacje walidacyjne dla BigDecimal, BigInteger i innych typów liczbowych z dokładnością decimal.
+Co to jest @Digits w Bean Validation?;@Digits to adnotacja walidacyjna oznaczająca że liczbowe pole musi być w określonym przedziale i mieć określoną liczbę cyfr po przecinku.
+Co to jest @AssertTrue w Bean Validation?;@AssertTrue to adnotacja walidacyjna oznaczająca że pole typu boolean musi mieć wartość true.

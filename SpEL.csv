@@ -1,0 +1,14 @@
+Co to jest SpEL?;SpEL (Spring Expression Language) to wyrafinowany język wyrażeń Springa używany do dynamicznego dostępu do i manipulowania obiektami atrybutami i metodami w konfiguracjach beanów.
+Jaki jest format wyrażeń SpEL?;Wyrażenia SpEL są umieszczane w stringach wewnątrz #{...}. Na przykład: #{bean.property}.
+Co to jest safe navigation operator w SpEL?;Safe navigation operator (?.) pozwala na bezpieczny dostęp do właściwości które mogą być null, zwracając null zamiast rzucania NullPointerException.
+Co to jest Elvis operator w SpEL?;Elvis operator (?:) to skrócony operator ternary który zwraca pierwszą wartość, jeśli nie jest null, w przeciwnym razie drugą wartość. #{a?:b}.
+Jak wstrzyknąć wartość z property file w SpEL?;Można użyć #{environment['property.name']} lub @Value("${property.name}") z placeholderem.
+Co to są inline lists w SpEL?;Inline lists pozwalają na tworzenie list wewnątrz wyrażeń np. #{1,2,3} tworzy listę z trzema elementami.
+Co to są inline maps w SpEL?;Inline maps pozwalają na tworzenie map wewnątrz wyrażeń np. #{key1:'value1' key2:'value2'} tworzy mapę.
+Jak wstrzyknąć wartość z beana w SpEL?;Można użyć #{beanName.property} aby uzyskać dostęp do właściwości beana.
+Co to jest T() operator w SpEL?;T() operator jest używany do odwoływania się do typów (klas) np. T(java.lang.Math).PI.
+Jak użyć wyrażeń SpEL w @Value?;@Value("#{expression}") pozwala na użycie wyrażeń SpEL wstrzykiwania wartości np. @Value("#{systemProperties['user.home']}").
+Co to są wyrażenia regularne w SpEL?;SpEL obsługuje wyrażenia regularne przez metody matches() i find() np. #{email matches '^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$'}.
+Co to jest collection selection w SpEL?;Collection selection wybiera elementy z kolekcji spełniające określony warunek np. #{list.?[value > 5]}.
+Co to jest collection projection w SpEL?;Collection projection przekształca każdy element kolekcji zgodnie z określonym wyrażeniem np. #{list.![value * 2]}.
+Co to są operatory logiczne w SpEL?;SpEL obsługuje standardowe operatory logiczne: and (&&), or (||), not (!).

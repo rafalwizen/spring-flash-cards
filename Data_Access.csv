@@ -1,0 +1,14 @@
+Co to jest JdbcTemplate w Spring?;JdbcTemplate to klasa upraszczająca pracę z JDBC automatycznie obsługująca wyjątki, connections, statements i resources.
+Co to jest NamedParameterJdbcTemplate w Spring?;NamedParameterJdbcTemplate to rozszerzenie JdbcTemplate wspierające nazwane parametry zamiast positional parameters w zapytaniach SQL.
+Co to jest DataSource w Spring?;DataSource to interfejs reprezentujący fabrykę połączeń z bazą danych. Spring udostępnia różne implementacje DataSource dla różnych potrzeb.
+Co to jest DatabaseClient w Spring R2DBC?;DatabaseClient to reactive database client dla R2DBC pozwalający na non-blocking dostęp do bazy danych w aplikacjach reactive.
+Co to jest @Repository w Spring Data?;@Repository oznacza klasę jako repozytorium i automatycznie tłumaczy wyjątki bazodanowe na DataAccessException z Springa.
+Co to jest DataAccessException w Spring?;DataAccessException to hierarchia wyjątków Springa do obsługi błędów dostępu do danych. Jest typu runtime exception.
+Co to jest CrudRepository w Spring Data?;CrudRepository to interfejs podstawowy w Spring Data udostępniający podstawowe operacje CRUD (Create Read Update Delete) dla encji.
+Co to jest JpaRepository w Spring Data?;JpaRepository to interfejs rozszerzający CrudRepository o specyficzne dla JPA metody np. findAll(), findById(), flush().
+Co to jest Spring Data JPA?;Spring Data JPA to część Spring Data ułatwiająca implementację repozytoriów JPA udostępniającą interfejsy i automatycznie generującą implementacje.
+Co to jest EntityManager w JPA?;EntityManager to główny interfejs JPA do pracy z encjami zapytaniami i transakcjami. Spring automatycznie zarządza jego lifecycle.
+Co to jest @Query w Spring Data JPA?;@Query pozwala na definiowanie niestandardowych zapytań JPA lub natywnych zapytań SQL dla metod repozytorium.
+Co to jest JpaRepository w Spring Data JPA?;JpaRepository to interfejs rozszerzający CrudRepository o specyficzne dla JPA metody takie jak findAll(), findById(), flush().
+Co to jest PagingAndSortingRepository w Spring Data?;PagingAndSortingRepository to interfejs udostępniający metody do paginacji i sortowania wyników zapytań.
+Co to jest @EntityScan w Spring Data JPA?;@EntityScan wskazuje pakiety do przeskanowania w poszukiwaniu encji JPA niezależne od component scanning.

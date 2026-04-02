@@ -1,0 +1,14 @@
+Co to jest Spring IoC Container?;Spring IoC Container to core kontener odpowiedzialny za tworzenie konfigurację i zarządzanie obiektami (beanami) w aplikacji Spring. Jest to implementacja wzorca Inversion of Control.
+Jakie są dwa główne rodzaje Dependency Injection w Springu?;Constructor Injection (wstrzykiwanie przez konstruktor) i Setter Injection (wstrzykiwanie przez metody set).
+Czym różni się BeanFactory od ApplicationContext?;BeanFactory to podstawowy kontener IoC, podczas gdy ApplicationContext to jego rozszerzenie z dodatkowymi funkcjami takimi jak wsparcie dla i18n, publikacja zdarzeń i integracja z web layer.
+Jakie są dwa główne typy konfiguracji kontenera Spring?;Konfiguracja XML i konfiguracja Java-based z użyciem adnotacji @Configuration i @Bean.
+Jak działa Inversion of Control w Springu?;IoC odwraca kontrolę - zamiast ręcznie tworzyć obiekty i zarządzać ich zależnościami, kontener Spring przejmuje to zadanie i automatycznie dostarcza odpowiednie zależności do obiektów.
+Co to są bean definitions w Springu?;Bean definitions to instrukcje definiujące jak stworzyć konkretny bean włączając jego nazwę, klasę, zależności i inne właściwości konfiguracyjne.
+Jakie są trzy główne metody tworzenia bean definitions?;XML configuration (@bean), Java-based configuration (@Bean method) i annotation-based configuration (@Component, @Service itp.).
+Co to są circular dependencies w Springu?;Circular dependencies to sytuacja gdy Bean A wymaga Bean B, a Bean B wymaga Bean A. Spring potrafi rozwiązać część circular dependencies przez setter injection, ale nie przez constructor injection.
+Jakie są trzy poziomy wstrzykiwania zależności?;Direct dependencies (pierwszy poziom) nested dependencies (zależności zależności) i autowired dependencies (automatyczne rozpoznawanie).
+Co to są lazy-initialized beans w Springu?;Lazy-initialized beans to bean'y które są tworzone dopiero wtedy gdy są potrzebne a nie przy starcie kontenera. Wymagają użycia adnotacji @Lazy.
+Co to są autowired dependencies w Springu?;Autowired dependencies to zależności które są automatycznie rozpoznawane i wstrzykiwane przez kontener Spring na podstawie typu lub nazwy beana.
+Jak Spring rozwiązuje zależności przy uruchamianiu aplikacji?;Spring tworzy graf zależności wszystkich beanów i rozwiązuje je w odpowiedniej kolejności upewniając się, że wszystkie wymagane beany są dostępne przed ich użyciem.
+Co to są inner beans w Springu?;Inner beans to bean'y zdefiniowane wewnątrz property lub constructor-arg elementu. Są one prywatne i nie mogą być wstrzykowane do innych beanów.
+Czym różni się @Inject od @Autowired?;@Inject to adnotacja JSR-330 (Java CDI), podczas gdy @Autowired to adnotacja Springa. Obie służą do wstrzykiwania zależności, ale @Inject jest bardziej przenośna.

@@ -1,0 +1,14 @@
+Co to jest AOP w Springu?;AOP (Aspect-Oriented Programming) to technika pozwalająca oddzielić cross-cutting concerns (np. logging, transakcje, security) od głównej logiki biznesowej.
+Co to jest Aspect w AOP?;Aspect to moduł zawierający cross-cutting concerns. W Springu aspects są implementowane jako klasy oznaczone @Aspect.
+Co to jest Join Point w AOP?;Join Point to punkt w wykonaniu programu gdzie aspect może być zastosowany np. wywołanie metody, rzucenie wyjątku.
+Co to jest Pointcut w AOP?;Pointcut to wyrażenie które wybiera join points do użycia z danym aspectem. Pointcut matches join points.
+Co to jest Advice w AOP?;Advice to akcja podjęta przez aspect w konkretnym join pointie. Spring obsługuje Before, After, AfterReturning, AfterThrowing i Around advice.
+Co to jest @Around w Spring AOP?;@Around to advice które opakowuje wywołanie metody. Pozwala na wykonanie kodu przed i po wywołaniu metody oraz modyfikację wyniku.
+Co to jest @Before w Spring AOP?;@Before to advice które jest wykonywane przed wywołaniem metody targetowej.
+Co to jest @After w Spring AOP?;@After to advice które jest wykonywane po wywołaniu metody targetowej niezależnie od tego czy zakończyła się sukcesem czy wyjątkiem.
+Co to jest @AfterReturning w Spring AOP?;@AfterReturning to advice które jest wykonywane tylko gdy metoda targetowa zwraca wynik pomyślnie.
+Co to jest @AfterThrowing w Spring AOP?;@AfterThrowing to advice które jest wykonywane tylko gdy metoda targetowa rzuca wyjątek.
+Co to jest @Pointcut w Spring AOP?;@Pointcut to adnotacja do definiowania pointcuts jako metod w klasach @Aspect które mogą być używane wielokrotnie.
+Co to jest @Aspect w Spring AOP?;@Aspect oznacza klasę jako aspect - moduł zawierający pointcuts i advice do użycia w AOP.
+Co to jest @EnableAspectJAutoProxy w Springu?;@EnableAspectJAutoProxy włącza automatyczne tworzenie proxy dla beanów w Spring AOP.
+Co to jest cross-cutting concerns w AOP?;Cross-cutting concerns to funkcjonalność używana w wielu częściach aplikacji np. logging, security, caching, transakcje.

@@ -1,0 +1,14 @@
+Co to jest @Transactional w Springu?;@Transactional to adnotacja oznaczająca metody lub klasy które powinny być wykonane w transakcji. Spring automatycznie zarządza transakcją dla oznaczonych metod.
+Jakie są dwa główne rodzaje zarządzania transakcjami w Springu?;Declarative transaction management (z użyciem @Transactional) i programmatic transaction management (z użyciem TransactionTemplate).
+Co to jest transaction propagation w Springu?;Transaction propagation określa jak transakcje interagują ze sobą np. REQUIRED (domyślny), REQUIRES_NEW, NESTED, MANDATORY itp.
+Co oznacza propagation REQUIRED?;REQUIRED oznacza że metoda dołączy do istniejącej transakcji lub stworzy nową jeśli żadna nie istnieje. Jest to domyślna wartość.
+Co oznacza propagation REQUIRES_NEW?;REQUIRES_NEW oznacza że metoda zawsze stworzy nową transakcję niezależnie od tego czy istnieje już transakcja czy nie.
+Co to jest transaction isolation w Springu?;Transaction isolation określa jak transakcje widzą zmiany dokonane przez inne transakcje np. READ_COMMITTED, REPEATABLE_READ, SERIALIZABLE.
+Co oznacza isolation READ_COMMITTED?;READ_COMMITTED oznacza że transakcja widzi tylko zmiany które zostały zatwierdzone przez inne transakcje.
+Co oznacza isolation SERIALIZABLE?;SERIALIZABLE oznacza najwyższy poziom izolacji - transakcje są wykonane sekwencyjnie, co zapobiega phantom reads, non-repeatable reads i dirty reads.
+Co to jest transaction timeout w Springu?;Transaction timeout określa maksymalny czas trwania transakcji w sekundach. Jeśli transakcja przekroczy ten limit zostanie rollbackowana automatycznie.
+Co to jest readOnly w @Transactional?;readOnly=true oznacza że transakcja jest tylko do odczytu. Pozwala to na optymalizacje bazy danych i zapobiega przypadkowym modyfikacjom.
+Co to jest rollbackFor w @Transactional?;rollbackFor określa typy wyjątków które wywołają rollback transakcji. Wartość domyślna to RuntimeException i Error.
+Co to jest noRollbackFor w @Transactional?;noRollbackFor określa typy wyjątków które NIE wywołają rollback transakcji, nawet jeśli są RuntimeException.
+Co to jest TransactionTemplate w Springu?;TransactionTemplate to klasa do programmatic transaction management pozwalająca na ręczną kontrolę transakcji w kodzie.
+Co to jest PlatformTransactionManager w Springu?;PlatformTransactionManager to główny interfejs do zarządzania transakcjami w Springu z implementacjami dla różnych technologii bazy danych.

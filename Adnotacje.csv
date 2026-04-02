@@ -1,0 +1,14 @@
+Do czego służy adnotacja @Component w Springu?;@Component oznacza klasę jako komponent Springa który zostanie automatycznie wykryty i zarejestrowany jako bean przez mechanizm classpath scanning.
+Czym różni się @Autowired od @Resource?;@Autowired to adnotacja Springa wspierająca autowiring przez typ, podczas gdy @Resource to adnotacja JSR-250 wspierająca autowiring przez nazwę.
+Do czego służy adnotacja @Value w Springu?;@Value służy do wstrzykiwania wartości z property sources do pól metod i parametrów konstruktora.
+Co to jest @Qualifier w Springu?;@Qualifier służy do rozwiązywania ambigualności, gdy wiele beanów pasuje do tego samego typu wstrzykiwania, pozwala na wskazanie konkretnego beana po nazwie lub innych kryteriach.
+Do czego służy adnotacja @Primary w Springu?;@Primary oznacza bean jako preferowany, gdy występuje wiele beans tego samego typu i nie użyto @Qualifier.
+Co to są stereotype annotations w Springu?;Stereotype annotations to specjalizacje @Component: @Service (warstwa serwisów), @Repository (warstwa DAO), @Controller (warstwa kontrolerów MVC).
+Do czego służy adnotacja @Repository w Springu?;@Repository oznacza klasę jako repozytorium i automatycznie tłumaczy wyjątki bazodanowe na DataAccessException z Springa.
+Czym różni się @Component od @Configuration?;@Configuration oznacza klasę jako źródło definicji beanów z pełną obsługą CGLIB dla metod @Bean podczas gdy @Component jest bardziej ogólną adnotacją dla komponentów.
+Co to jest @Lazy w Springu?;@Lazy opóźnia inicjalizację beana do momentu jego pierwszego użycia zamiast przy starcie aplikacji.
+Do czego służy adnotacja @Scope w Springu?;@Scope określa scope beana (singleton, prototype, request, session itp.). Można go również użyć jako meta-adnotację do stworzenia customowych scope'ów.
+Co to jest @DependsOn w Springu?;@DependsOn wymusza inicjalizację określonych beanów przed zainicjalizowaniem tego beana. Używane do określenia zależności startup.
+Co to jest @Description w Springu?;@Description dodaje opis beana do metadanych kontenera, używany głównie w dokumentacji i narzędziach.
+Co to jest @Indexed w Springu?;@Indexed oznacza typ do uwzględnienia w indeksie komponentów Springa co przyspiesza proces skanowania.
+Co to jest @Lookup w Springu?;@Lookup oznacza metodę w beanie singleton która będzie zwracać nową instancję zależnego beana prototype przy każdym wywołaniu.
